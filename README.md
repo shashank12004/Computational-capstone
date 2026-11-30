@@ -3,6 +3,8 @@
 **Course topic:** ENSP401 Topic 15 – Cloud DevOps Deployment and Rollback  
 **Mode:** Local Docker-based deployment simulation on Windows. This is not an actual AWS deployment.
 
+#No comments
+
 ## 1. Architecture
 
 GitHub push -> Jenkins pipeline -> Maven build and JUnit tests -> Docker image -> local Docker deployment -> HTTP health check -> promote new version or restore previous container.
