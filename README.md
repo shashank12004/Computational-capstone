@@ -3,7 +3,7 @@
 **Course topic:** ENSP401 Topic 15 – Cloud DevOps Deployment and Rollback  
 **Mode:** Local Docker-based deployment simulation on Windows. This is not an actual AWS deployment.
 
-#No comments
+#No comments added 
 
 ## 1. Architecture
 
