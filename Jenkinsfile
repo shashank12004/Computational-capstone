@@ -17,7 +17,7 @@ pipeline {
     environment {
         IMAGE_NAME = 'cloud-devops-app'
         CONTAINER_NAME = 'cloud-app-current'
-        APP_PORT = '8080'
+        APP_PORT = '8081'
     }
 
     stages {
@@ -49,7 +49,7 @@ pipeline {
             steps {
                 powershell '''
                     $simulate = "$env:SIMULATE_FAILURE".ToLower() -eq "true"
-                    .\\scripts\\deploy.ps1 -Image "$env:IMAGE_NAME`:$env:IMAGE_TAG" -Port 8080 -SimulateFailure:$simulate
+                    .\\scripts\deploy.ps1 -Image "$env:IMAGE_NAME`:$env:IMAGE_TAG" -Port $env:APP_PORT -SimulateFailure:$simulate
                     if ($LASTEXITCODE -ne 0) { throw "Deployment/health check failed; rollback was attempted." }
                 '''
             }
